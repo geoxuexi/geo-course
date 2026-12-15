@@ -36,7 +36,7 @@ AI 要先能搜到、读到你的网页，才可能引用你。最常见的原�
 
 - 模板：[8 项技术检查表](../templates/05-8项技术检查表.md)
 - 模板：[robots.txt 配置](../templates/05-robots.txt)
-- 工具：[门禁检查：自动查完 8 项里的 5 项](https://geoxuexi.net/tools/site-check/)
+- 工具：[AI 爬虫检测：自动查完 8 项里的 5 项](https://geoxuexi.net/tools/site-check/)
 
 ---
 

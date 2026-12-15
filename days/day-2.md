@@ -36,7 +36,7 @@
 ## 这一天用到的模板和工具
 
 - 模板：[AI 体检记录表（CSV）](../templates/02-AI体检记录表.csv)
-- 工具：[体检问卷：生成问题清单和记录表](https://geoxuexi.net/tools/checkup/)
+- 工具：[GEO 提示词生成器：生成问题清单（提示词）和记录表](https://geoxuexi.net/tools/checkup/)
 
 ---
 
