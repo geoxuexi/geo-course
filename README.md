@@ -1,21 +1,34 @@
-<p align="center">
-  <a href="https://geoxuexi.net/start/"><img src="assets/banner.svg" alt="GEO学习网 7 天免费课程：自己做 GEO，让豆包推荐你" width="100%"></a>
+<div align="center">
+
+<a href="https://geoxuexi.net"><img src="assets/logo.svg" width="88" height="88" alt="GEO学习网"></a>
+
+<h1>GEO 7 天入门课</h1>
+
+<p><b>自己做 GEO，让豆包推荐你</b></p>
+
+<p>零基础上手，只用豆包、DeepSeek 和一张表格，每一步都有出处</p>
+
+<p>
+  <a href="https://github.com/geoxuexi/geo-course/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/geoxuexi/geo-course?style=flat&logo=github&color=yellow"></a>
+  <a href="https://github.com/geoxuexi/geo-course/commits/main"><img alt="最近更新" src="https://img.shields.io/github/last-commit/geoxuexi/geo-course?label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0&color=brightgreen"></a>
+  <img alt="7 天" src="https://img.shields.io/badge/%E8%AF%BE%E7%A8%8B-7_%E5%A4%A9-orange">
+  <img alt="免费" src="https://img.shields.io/badge/%E4%BB%B7%E6%A0%BC-%E5%85%8D%E8%B4%B9-success">
+  <a href="LICENSE"><img alt="CC BY-NC 4.0" src="https://img.shields.io/badge/license-CC_BY--NC_4.0-lightgrey"></a>
+  <img alt="简体中文" src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-red">
+  <a href="https://geoxuexi.net"><img alt="官网 geoxuexi.net" src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-geoxuexi.net-0f6b5c"></a>
 </p>
 
-<p align="center">
-  <a href="https://geoxuexi.net/start/"><b>开始学习</b></a> ·
-  <a href="https://geoxuexi.net/data/">每周 AI 引用榜</a> ·
+<p>
+  <a href="https://geoxuexi.net/start/">开始学习</a> ·
+  <a href="#七天怎么安排">七天安排</a> ·
+  <a href="#模板">模板</a> ·
   <a href="https://geoxuexi.net/tools/">免费工具</a> ·
-  <a href="https://github.com/geoxuexi/geo-tools">工具源码</a>
+  <a href="https://geoxuexi.net/data/">AI 引用榜</a>
 </p>
 
-<p align="center">
-  <img alt="7 天" src="https://img.shields.io/badge/课程-7_天-0f6b5c">
-  <img alt="免费" src="https://img.shields.io/badge/价格-免费-0f6b5c">
-  <img alt="CC BY-NC 4.0" src="https://img.shields.io/badge/协议-CC_BY--NC_4.0-0f6b5c">
-</p>
+</div>
 
-# GEO 7 天入门课：大纲、要点和模板
+---
 
 GEO（生成式引擎优化）是让你的内容更容易被豆包、DeepSeek、通义千问、腾讯元宝这类 AI 在回答里引用的方法。这门课用 7 天带你完整做一遍：先看清 AI 现在怎么说你，再改内容和网站，然后去 AI 常读的平台发布，最后用数据确认效果。
 
