@@ -1,0 +1,26 @@
+# 放行国内主要爬虫的 robots.txt 配置。来自 GEO学习网第 5 天：https://geoxuexi.net/start/day-5/
+# 每个爬虫各写一段，是因为有站长反映部分爬虫不认合并写法。
+# 这份爬虫名单来自社区整理，不是官方文档。
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
+User-agent: *
+Allow: /
+# 把 /admin/ 换成你后台的实际路径，没有就删掉这一行
+Disallow: /admin/
+
+# 把下面一行换成你的域名
+Sitemap: https://你的域名/sitemap.xml
