@@ -61,9 +61,9 @@ GEO（生成式引擎优化）是让你的内容更容易被豆包、DeepSeek、
 | 模板 | 用在哪天 | 说明 |
 |---|---|---|
 | [AI 引用观察表](templates/01-AI引用观察表.md) | 第 1 天 | 3 个问题 × 2 个 AI，记下引用了谁 |
-| [AI 体检记录表](templates/02-AI体检记录表.csv) | 第 2 天 | CSV，可以用 Excel 或 WPS 打开；问题清单可以用[体检问卷](https://geoxuexi.net/tools/checkup/)生成 |
+| [AI 体检记录表](templates/02-AI体检记录表.csv) | 第 2 天 | CSV，可以用 Excel 或 WPS 打开；问题清单可以用[GEO 提示词生成器](https://geoxuexi.net/tools/checkup/)生成 |
 | [发布前检查清单](templates/04-发布前检查清单.md) | 第 4 天 | 8 条，发布文章前逐条过一遍 |
-| [8 项技术检查表](templates/05-8项技术检查表.md) | 第 5 天 | 其中 5 项可以用[门禁检查](https://geoxuexi.net/tools/site-check/)自动查 |
+| [8 项技术检查表](templates/05-8项技术检查表.md) | 第 5 天 | 其中 5 项可以用[AI 爬虫检测](https://geoxuexi.net/tools/site-check/)自动查 |
 | [robots.txt 配置](templates/05-robots.txt) | 第 5 天 | 放行国内主要爬虫，改一行域名就能用 |
 | [平台信息核对表](templates/06-平台信息核对表.md) | 第 6 天 | 核对各平台上的名称、地址、电话、营业时间 |
 | [GEO 周报模板](templates/07-GEO周报模板.md) | 第 7 天 | 每次复测后写几行，给自己或老板看 |
