@@ -1,6 +1,6 @@
 # 第 4 天：怎么写一篇 AI 愿意引用的文章？
 
-> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.net/start/day-4/](https://geoxuexi.net/start/day-4/)**
+> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.cn/start/day-4/](https://geoxuexi.cn/start/day-4/)**
 
 **用时（阅读加动手）**：约 2 小时　**做完你手里会有**：一篇答案前置、有数字有出处的文章
 
@@ -52,4 +52,4 @@
 
 [← 第 3 天](day-3.md) · [目录](../README.md) · [第 5 天 →](day-5.md)
 
-读全文：[怎么写一篇 AI 愿意引用的文章？](https://geoxuexi.net/start/day-4/)　|　内容来自 [GEO学习网](https://geoxuexi.net)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。
+读全文：[怎么写一篇 AI 愿意引用的文章？](https://geoxuexi.cn/start/day-4/)　|　内容来自 [GEO学习网](https://geoxuexi.cn)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。

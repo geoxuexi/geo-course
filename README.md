@@ -35,13 +35,13 @@ GEO（生成式引擎优化）是让你的内容更容易被豆包、DeepSeek、
 
 | 天 | 要解决的问题 | 做完你手里会有 | 用时 | 全文 |
 |---|---|---|---|---|
-| [第 1 天](days/day-1.md) | 豆包等 AI 是怎么决定引用哪些网页的？ | 一张 6 行的“AI 引用观察表” | 约 50 分钟 | [第 1 天：豆包与 DeepSeek 引用机制观察表](https://geoxuexi.net/start/day-1/) |
-| [第 2 天](days/day-2.md) | 怎么给品牌做一次 AI 体检？ | 你的“第 0 天基线”：提及率和说法准确率 | 约 2 小时 | [第 2 天：记录品牌在 AI 回答中的提及率与准确率](https://geoxuexi.net/start/day-2/) |
-| [第 3 天](days/day-3.md) | 怎么找出 AI 最常引用哪些网站？ | 一张信源地图和 5 个目标问题 | 约 1.5 小时 | [第 3 天：找出 AI 最常引用的网站并绘制信源地图](https://geoxuexi.net/start/day-3/) |
-| [第 4 天](days/day-4.md) | 怎么写一篇 AI 愿意引用的文章？ | 一篇答案前置、有数字有出处的文章 | 约 2 小时 | [第 4 天：写出答案前置、有数据有出处的文章](https://geoxuexi.net/start/day-4/) |
-| [第 5 天](days/day-5.md) | AI 搜不到我的网站怎么办？8 项技术检查 | 一份 8 项技术检查结果 | 约 1.5 小时 | [第 5 天：GEO 网站 8 项技术检查与 robots.txt](https://geoxuexi.net/start/day-5/) |
-| [第 6 天](days/day-6.md) | GEO 站外怎么做，内容该发在哪些平台？ | 一张平台信息核对表，两篇站外发布 | 约 1.5 小时 | [第 6 天：选择站外发布平台并统一品牌信息](https://geoxuexi.net/start/day-6/) |
-| [第 7 天](days/day-7.md) | 怎么判断 GEO 有没有效果？复测方法 | 第一次复测和一份周报 | 约 1 小时 | [第 7 天：GEO 监控报告解读与周报模板](https://geoxuexi.net/start/day-7/) |
+| [第 1 天](days/day-1.md) | 豆包等 AI 是怎么决定引用哪些网页的？ | 一张 6 行的“AI 引用观察表” | 约 50 分钟 | [第 1 天：豆包与 DeepSeek 引用机制观察表](https://geoxuexi.cn/start/day-1/) |
+| [第 2 天](days/day-2.md) | 怎么给品牌做一次 AI 体检？ | 你的“第 0 天基线”：提及率和说法准确率 | 约 2 小时 | [第 2 天：记录品牌在 AI 回答中的提及率与准确率](https://geoxuexi.cn/start/day-2/) |
+| [第 3 天](days/day-3.md) | 怎么找出 AI 最常引用哪些网站？ | 一张信源地图和 5 个目标问题 | 约 1.5 小时 | [第 3 天：找出 AI 最常引用的网站并绘制信源地图](https://geoxuexi.cn/start/day-3/) |
+| [第 4 天](days/day-4.md) | 怎么写一篇 AI 愿意引用的文章？ | 一篇答案前置、有数字有出处的文章 | 约 2 小时 | [第 4 天：写出答案前置、有数据有出处的文章](https://geoxuexi.cn/start/day-4/) |
+| [第 5 天](days/day-5.md) | AI 搜不到我的网站怎么办？8 项技术检查 | 一份 8 项技术检查结果 | 约 1.5 小时 | [第 5 天：GEO 网站 8 项技术检查与 robots.txt](https://geoxuexi.cn/start/day-5/) |
+| [第 6 天](days/day-6.md) | GEO 站外怎么做，内容该发在哪些平台？ | 一张平台信息核对表，两篇站外发布 | 约 1.5 小时 | [第 6 天：选择站外发布平台并统一品牌信息](https://geoxuexi.cn/start/day-6/) |
+| [第 7 天](days/day-7.md) | 怎么判断 GEO 有没有效果？复测方法 | 第一次复测和一份周报 | 约 1 小时 | [第 7 天：GEO 监控报告解读与周报模板](https://geoxuexi.cn/start/day-7/) |
 
 用时包括阅读和动手。第 2、4 天最重，时间紧可以把一天拆成两天。没有网站的人可以跳过第 5 天。
 
@@ -80,31 +80,31 @@ GEO（生成式引擎优化）是让你的内容更容易被豆包、DeepSeek、
 
 ## 核心专题与实用工具
 
-以下内容都来自 [GEO学习网：从零开始学习 GEO](https://geoxuexi.net/)。
+以下内容都来自 [GEO学习网：从零开始学习 GEO](https://geoxuexi.cn/)。
 
 **入门与进阶**
 
-- [零基础 GEO 教程：7 天完整讲解、案例与小测](https://geoxuexi.net/start/)
-- [GEO 和 SEO 有什么区别，两者如何配合](https://geoxuexi.net/learn/geo-vs-seo/)
-- [按学习进度选择入门或进阶 GEO 课程](https://geoxuexi.net/courses/)
-- 遇到不熟悉的概念，可以查[GEO 中文术语词典](https://geoxuexi.net/glossary/)
+- [零基础 GEO 教程：7 天完整讲解、案例与小测](https://geoxuexi.cn/start/)
+- [GEO 和 SEO 有什么区别，两者如何配合](https://geoxuexi.cn/learn/geo-vs-seo/)
+- [按学习进度选择入门或进阶 GEO 课程](https://geoxuexi.cn/courses/)
+- 遇到不熟悉的概念，可以查[GEO 中文术语词典](https://geoxuexi.cn/glossary/)
 
 **不同 AI 平台**
 
-- [豆包如何搜索和引用网页内容](https://geoxuexi.net/ai/doubao/)
-- [DeepSeek 联网回答如何选择和引用内容](https://geoxuexi.net/ai/deepseek/)
+- [豆包如何搜索和引用网页内容](https://geoxuexi.cn/ai/doubao/)
+- [DeepSeek 联网回答如何选择和引用内容](https://geoxuexi.cn/ai/deepseek/)
 
 **检测与衡量**
 
-- [免费检测 AI 爬虫能否访问和读取你的网站](https://geoxuexi.net/tools/site-check/)
-- [GEO 监测工具对比与接入前准备](https://geoxuexi.net/tools/monitoring/)
-- [如何衡量 GEO 效果：常用指标与统计方法](https://geoxuexi.net/learn/measure-geo/)
+- [免费检测 AI 爬虫能否访问和读取你的网站](https://geoxuexi.cn/tools/site-check/)
+- [GEO 监测工具对比与接入前准备](https://geoxuexi.cn/tools/monitoring/)
+- [如何衡量 GEO 效果：常用指标与统计方法](https://geoxuexi.cn/learn/measure-geo/)
 - 复测后如何读懂监控报告，见上方[第 7 天课程](#七天怎么安排)
 
 **公开数据与合规**
 
-- [每周公开：国内 4 大 AI 引用了哪些网站](https://geoxuexi.net/data/)
-- [上海 GEO 合规指引（2026）：20 条能做与不能做的事项](https://geoxuexi.net/dongtai/policy/shanghai-geo-compliance-guideline-2026/)
+- [每周公开：国内 4 大 AI 引用了哪些网站](https://geoxuexi.cn/data/)
+- [上海 GEO 合规指引（2026）：20 条能做与不能做的事项](https://geoxuexi.cn/dongtai/policy/shanghai-geo-compliance-guideline-2026/)
 
 ## 学完之后
 

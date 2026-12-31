@@ -1,6 +1,6 @@
 # 第 3 天：怎么找出 AI 最常引用哪些网站？
 
-> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.net/start/day-3/](https://geoxuexi.net/start/day-3/)**
+> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.cn/start/day-3/](https://geoxuexi.cn/start/day-3/)**
 
 **用时（阅读加动手）**：约 1.5 小时　**做完你手里会有**：一张信源地图和 5 个目标问题
 
@@ -37,4 +37,4 @@
 
 [← 第 2 天](day-2.md) · [目录](../README.md) · [第 4 天 →](day-4.md)
 
-读全文：[怎么找出 AI 最常引用哪些网站？](https://geoxuexi.net/start/day-3/)　|　内容来自 [GEO学习网](https://geoxuexi.net)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。
+读全文：[怎么找出 AI 最常引用哪些网站？](https://geoxuexi.cn/start/day-3/)　|　内容来自 [GEO学习网](https://geoxuexi.cn)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。

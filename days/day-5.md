@@ -1,6 +1,6 @@
 # 第 5 天：AI 搜不到我的网站怎么办？8 项技术检查
 
-> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.net/start/day-5/](https://geoxuexi.net/start/day-5/)**
+> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.cn/start/day-5/](https://geoxuexi.cn/start/day-5/)**
 
 **用时（阅读加动手）**：约 1.5 小时　**做完你手里会有**：一份 8 项技术检查结果
 
@@ -36,10 +36,10 @@ AI 要先能搜到、读到你的网页，才可能引用你。最常见的原�
 
 - 模板：[8 项技术检查表](../templates/05-8项技术检查表.md)
 - 模板：[robots.txt 配置](../templates/05-robots.txt)
-- 工具：[AI 爬虫检测：自动查完 8 项里的 5 项](https://geoxuexi.net/tools/site-check/)
+- 工具：[AI 爬虫检测：自动查完 8 项里的 5 项](https://geoxuexi.cn/tools/site-check/)
 
 ---
 
 [← 第 4 天](day-4.md) · [目录](../README.md) · [第 6 天 →](day-6.md)
 
-读全文：[AI 搜不到我的网站怎么办？8 项技术检查](https://geoxuexi.net/start/day-5/)　|　内容来自 [GEO学习网](https://geoxuexi.net)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。
+读全文：[AI 搜不到我的网站怎么办？8 项技术检查](https://geoxuexi.cn/start/day-5/)　|　内容来自 [GEO学习网](https://geoxuexi.cn)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。

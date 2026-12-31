@@ -1,4 +1,4 @@
-# 放行国内主要爬虫的 robots.txt 配置。来自 GEO学习网第 5 天：https://geoxuexi.net/start/day-5/
+# 放行国内主要爬虫的 robots.txt 配置。来自 GEO学习网第 5 天：https://geoxuexi.cn/start/day-5/
 # 每个爬虫各写一段，是因为有站长反映部分爬虫不认合并写法。
 # 这份爬虫名单来自社区整理，不是官方文档。
 

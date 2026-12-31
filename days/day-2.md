@@ -1,6 +1,6 @@
 # 第 2 天：怎么给品牌做一次 AI 体检？
 
-> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.net/start/day-2/](https://geoxuexi.net/start/day-2/)**
+> 这一页是要点和动手清单。完整的讲解、案例和小测在 GEO学习网：**[geoxuexi.cn/start/day-2/](https://geoxuexi.cn/start/day-2/)**
 
 **用时（阅读加动手）**：约 2 小时　**做完你手里会有**：你的“第 0 天基线”：提及率和说法准确率
 
@@ -36,10 +36,10 @@
 ## 这一天用到的模板和工具
 
 - 模板：[AI 体检记录表（CSV）](../templates/02-AI体检记录表.csv)
-- 工具：[GEO 提示词生成器：生成问题清单（提示词）和记录表](https://geoxuexi.net/tools/checkup/)
+- 工具：[GEO 提示词生成器：生成问题清单（提示词）和记录表](https://geoxuexi.cn/tools/checkup/)
 
 ---
 
 [← 第 1 天](day-1.md) · [目录](../README.md) · [第 3 天 →](day-3.md)
 
-读全文：[怎么给品牌做一次 AI 体检？](https://geoxuexi.net/start/day-2/)　|　内容来自 [GEO学习网](https://geoxuexi.net)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。
+读全文：[怎么给品牌做一次 AI 体检？](https://geoxuexi.cn/start/day-2/)　|　内容来自 [GEO学习网](https://geoxuexi.cn)，采用 CC BY-NC 4.0 协议，转载请注明出处并链接原文。
